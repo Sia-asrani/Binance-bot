@@ -1,4 +1,6 @@
 .env
-*pycache*
-.venv
-./venv
+__pycache__/
+*.pyc
+.venv/
+trading_bot.log
+logs/

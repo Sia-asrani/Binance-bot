@@ -14,3 +14,14 @@ class Config(BaseSettings):
     base_url: str = Field("https://testnet.binancefuture.com", alias="BINANCE_BASE_URL") #static endpoint
 
     model_config = {"env_file": ".env", "env_file_encoding": "utf-8", "extra": "ignore"}
+    
+    
+#testing env
+if __name__ == "__main__":
+    try:
+        cfg = Config()
+        print(f"✅ Config loaded successfully!")
+        print(f"Base URL: {cfg.base_url}")
+        print(f"API Key: {cfg.api_key[:5]}... (hidden for security)")
+    except Exception as e:
+        print(f"❌ Config Error: {e}")
